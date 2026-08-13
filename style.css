@@ -1,0 +1,121 @@
+@font-face {
+    font-family: Figtree-medium;
+    src: url("assets\fonts\static\Figtree-Medium.ttf");
+}
+@font-face {
+    font-family: Figtree-bold;
+    src: url("assets\fonts\static\Figtree-ExtraBold.ttf");
+}
+
+@font-face {
+    font-family: Figtree-reg;
+    src: url("assets\fonts\Figtree-VariableFont_wght.ttf");
+}
+
+:root {
+    --yellow : #F4D04E;
+    --gray-950: #111111;
+    --gray-500:#6B6B6B;
+    --text-preset1-size: 24px;
+    --text-preset2-size: 16px;
+    --text-preset3-size: 14px;
+    --text-line-height: 150%;
+}
+
+body {
+    background-color: var(--yellow);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+
+}
+
+.card {
+    background-color: white;
+    border-radius:20px;
+    padding: 24px;
+    gap: 24px;
+    box-shadow: 8px 8px var(--gray-950);
+    height: fit-content;
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+}
+
+.image img {
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.content {
+    gap: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin:0;
+    padding: 0;
+}
+
+#badge {
+    color:var(--gray-950);
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: var(--text-line-height);
+    background-color: var(--yellow);
+    border-radius: 4px;
+
+}
+
+.head {
+    margin: 0;
+    font-family: Fitgree-bold;
+    font-weight: 900;
+    font-size: var(--text-preset1-size);
+}
+
+.subtext {
+    margin: 0;
+    color: var(--gray-950);
+    font-size: var(--text-preset3-size);
+}
+
+.body {
+    margin: 0;
+    color: var(--gray-500);
+    font-size: var(--text-preset2-size);
+}
+
+.profile img {
+    height: 32px;
+    width: 32px;
+
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile p {
+    font-weight: bold;
+}
+
+@media (max-width: 375px) {
+    .subtext {
+        font-size: 12px;
+    }
+
+    .head {
+        font-size: 20px;
+    }
+
+    .body {
+        font-size: 14px;
+    }
+
+}
